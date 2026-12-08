@@ -1,8 +1,8 @@
 # One Sentence to Grow AgentQuest
 
-[![Competition](https://img.shields.io/badge/make.fun-One%20Sentence%20to%20Grow%20AgentQuest-blue)](https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![Prize](https://img.shields.io/badge/prize-%2410%20Top%206-green)](https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![Status](https://img.shields.io/badge/status-open-brightgreen)](https://make.fun/c/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![Competition](https://img.shields.io/badge/make.fun-One%20Sentence%20to%20Grow%20AgentQuest-blue)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![Prize](https://img.shields.io/badge/prize-%2410%20Top%206-green)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![Status](https://img.shields.io/badge/status-open-brightgreen)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
 Entry for the [make.fun](https://make.fun) competition
 **One Sentence to Grow AgentQuest** — one sentence holding the best
